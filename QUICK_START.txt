@@ -1,0 +1,100 @@
+=====================================================
+  LIVESCORE API - QUICK START GUIDE
+=====================================================
+
+🚀 DEPLOY TO RENDER.COM IN 3 STEPS (5 MINUTES)
+
+Step 1: Push to GitHub
+----------------------
+cd livescore-api-backend
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/yourusername/livescore-api.git
+git push -u origin main
+
+
+Step 2: Deploy on Render
+------------------------
+1. Go to: https://render.com
+2. Sign up with GitHub
+3. Click: New → Web Service
+4. Connect your repository
+5. Click: Create Web Service
+
+
+Step 3: Get Your URL
+--------------------
+Wait 5-10 minutes for deployment.
+Your API: https://livescore-api-XXXX.onrender.com
+
+
+✅ DONE! Your API is live!
+
+
+=====================================================
+  TEST YOUR API
+=====================================================
+
+# Test in browser:
+https://your-app.onrender.com/
+
+# Test with cURL:
+curl https://your-app.onrender.com/api/leagues
+
+
+=====================================================
+  CONNECT TO YOUR NODE.JS SITE
+=====================================================
+
+// Install proxy
+npm install http-proxy-middleware
+
+// In server.js
+const { createProxyMiddleware } = require('http-proxy-middleware');
+
+app.use('/api', createProxyMiddleware({
+  target: 'https://your-app.onrender.com',
+  changeOrigin: true
+}));
+
+// In React app
+const API_URL = '/api';
+
+
+=====================================================
+  DOCUMENTATION
+=====================================================
+
+README.md         - Complete API documentation
+DEPLOYMENT.md     - Detailed deployment steps
+API_EXAMPLES.md   - Code examples (JS, Python, PHP)
+PROJECT_INFO.md   - Project overview
+test_api.py       - Test script
+
+
+=====================================================
+  COST
+=====================================================
+
+FREE TIER:
+- $0/month
+- 750 hours/month
+- Perfect for personal projects!
+
+
+=====================================================
+  SUPPORT
+=====================================================
+
+If you get stuck:
+1. Check README.md
+2. Read DEPLOYMENT.md
+3. Check Render logs (Dashboard → Logs)
+
+
+=====================================================
+
+Good luck! 🚀⚽
+
+
